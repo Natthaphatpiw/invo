@@ -27,10 +27,12 @@ Optional:
 - `OPENAI_MODEL` (default `gpt-4.1-mini`)
 
 ## Pages
-- `/` Upload prototype (select doc type → upload PDF → AI extraction)
+- `/` Upload prototype (select doc type → upload PDF/image → AI extraction)
 - `/dashboard` Dashboard summary from Supabase data
+- `/reports/tax` Tax summary report (print/save as PDF)
+- `/reports/e-tax` e-Tax preview (print/save as PDF)
 
 ## Notes
 - Payment email send is mock (no real email service connected yet)
 - PDF OCR uses OpenAI Responses API with file input
-# invo
+- Reports use browser print-to-PDF
